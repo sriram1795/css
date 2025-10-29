@@ -1,0 +1,25 @@
+.imges{
+    width: 200px;
+    height: 300px;
+    /* border: 2px solid; */
+    display: inline-block;
+    
+}
+.imges img{
+    width: 100%;
+}
+.imges h1{
+    font-size: 100%;
+}
+.imges p{
+    font-size: 60%;
+    padding-bottom: 30px;
+}
+.all{
+    justify-content: space-between;
+    padding-top: 30px;
+    /* padding-bottom: 30px; */
+}
+.bb{
+    padding-top: 30px;
+}

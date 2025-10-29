@@ -1,0 +1,115 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.nav {
+  border-bottom: 1px solid #ddd;
+  padding: 15px;
+  background-color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav span {
+  font-size: 110%;
+  color: black;
+}
+
+.span2 span {
+  margin-left: 20px;
+  cursor: pointer;
+}
+
+/* Hero image */
+.main_img {
+  position: relative;
+}
+
+.main_img img {
+  width: 100%;
+  height: auto;
+}
+
+.MR {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.bold {
+  background-color: black;
+  color: white;
+  font-size: 200%;
+  padding: 8px;
+}
+
+.or {
+  color: white;
+  font-size: 200%;
+}
+
+/* Section Head */
+.head {
+  margin: 40px 20px 20px;
+}
+
+h2 {
+  text-align: left;
+}
+
+/* Projects Grid */
+.inline {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  padding: 20px;
+}
+
+.projects {
+  position: relative;
+  border: 2px solid #eee;
+  overflow: hidden;
+  border-radius: 5px;
+}
+
+.projects img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.sum {
+  background-color: black;
+  color: white;
+  position: absolute;
+  top: 0;
+  left: 0;
+  font-size: 120%;
+  padding: 5px 10px;
+}
+
+/* Responsive Navbar for Phones */
+@media (max-width: 768px) {
+  .nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .span2 {
+    margin-top: 10px;
+  }
+
+  .MR {
+    font-size: 150%;
+  }
+}
